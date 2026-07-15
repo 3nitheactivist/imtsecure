@@ -7,8 +7,10 @@
   "scripts": {
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
+    "postinstall": "prisma generate",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
+    "prisma:deploy": "prisma migrate deploy",
     "prisma:seed": "node prisma/seed.js",
     "prisma:studio": "prisma studio"
   },
@@ -23,9 +25,7 @@
     "dotenv": "16.4.7",
     "express": "5.2.1",
     "jsonwebtoken": "9.0.3",
+    "prisma": "6.19.3",
     "zod": "3.24.1"
-  },
-  "devDependencies": {
-    "prisma": "6.19.3"
   }
 }
