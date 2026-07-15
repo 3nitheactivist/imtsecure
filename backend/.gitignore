@@ -1,0 +1,19 @@
+node_modules/
+.env
+.env.local
+dist/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+.env
+.env.local
+dist/
+backend/node_modules/
+frontend/node_modules/
+frontend/dist/
+EOF
